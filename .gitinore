@@ -1,0 +1,41 @@
+# Virtual Environments
+# Ignoring your specific "bb" folder and common names
+bb/
+venv/
+env/
+ENV/
+
+# Python / Django
+# These are temporary files that Python creates to run faster
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Database
+# Crucial: Each group member should have their own local database
+db.sqlite3
+*.sqlite3
+
+# Django Static/Media
+# These are for uploaded images and collected CSS/JS files
+/static/
+/media/
+staticfiles/
+
+# Environment Secrets
+# Never push your secret keys or passwords to GitHub
+.env
+local_settings.py
+
+# IDE / Editor Files
+# Keeps your VS Code or PyCharm settings private
+.vscode/
+.idea/
+*.swp
+*.bak
+
+# Operating System Files
+.DS_Store
+Thumbs.db
